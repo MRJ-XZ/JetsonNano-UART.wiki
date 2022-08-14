@@ -1,4 +1,4 @@
-Jetson Nano B01 board is used for many projects and Some projects Need UART communication protocol alongside their main core; Jetson Nano board is equiped with UART pins on their **J41 Header** (40-pin part) to fulfill it. Unfortunately Nvidia forums are full of people having problem using this feature and no solid solution is found. As I was working on my project, i encountered problems like others; so i made some tests and figured that transmitting pin(TX) is making troubles in sending data and received data in destination is corrupted. 
+As I was working on my project, i encountered problems like others; so i made some tests and figured that transmitting pin(TX) is making troubles in sending data and received data in destination is corrupted. 
  
 **Receiving pin(RX) is working well and i didn't encounter any problem; So feel free to use this pin for receiving data( /dev/ttyTHS0 is the file you need to use if you're wondering).**
 
