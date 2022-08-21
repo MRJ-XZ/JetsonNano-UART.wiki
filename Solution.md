@@ -24,13 +24,15 @@ If you're having problem with that, you can use the shell that i provided. It wi
 Place the shell script in **~/** directory then run these commands:
 
     sudo chmod +x Jetson-shell.sh
+    sudo cp Jetson-shell.sh /etc/init.d
+    sudo ln -s /etc/init.d/Jetson-shell.sh /etc/rc.d
     crontab -e
 
 If this is the first time you're using crontab, it will ask you to choose a text editor. 
 
 Copy this to the opened file:
 
-    @reboot Jetson-shell.sh
+    @reboot sh /home/<user-name>/Jetson-shell.sh
 
 Now you're ready to go. 
 
